@@ -1,0 +1,6 @@
+pandas
+requests
+fpdf
+plotly
+streamlit
+scikit-learn
